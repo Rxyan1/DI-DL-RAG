@@ -1,0 +1,79 @@
+[
+  {
+    "doc_id": "bronze_fastf1_core_api",
+    "filename": "fastf1_core_api.html",
+    "format": "html",
+    "source_url": "https://docs.fastf1.dev/core.html",
+    "description": "FastF1 Core API - Session, Laps, Telemetry, Results",
+    "size_bytes": 258045,
+    "sha256": "ce91d9d28a08e7e32df89da0448ad4420380ed9de386cee30770eb1afc329e03",
+    "fetch_date": "2026-06-27T09:26:48.889184+00:00",
+    "ingestion_date": "2026-06-27T09:26:50.687810+00:00"
+  },
+  {
+    "doc_id": "bronze_fastf1_general_functions",
+    "filename": "fastf1_general_functions.html",
+    "format": "html",
+    "source_url": "https://docs.fastf1.dev/fastf1.html",
+    "description": "FastF1 General Functions - get_session, caching, events",
+    "size_bytes": 91257,
+    "sha256": "3032b330b72aa3c3cdbbdf25aa88dc60b70fbc380a682969557376dbfdcfdb85",
+    "fetch_date": "2026-06-27T09:26:49.091491+00:00",
+    "ingestion_date": "2026-06-27T09:26:50.687810+00:00"
+  },
+  {
+    "doc_id": "bronze_fastf1_events",
+    "filename": "fastf1_events.html",
+    "format": "html",
+    "source_url": "https://docs.fastf1.dev/events.html",
+    "description": "FastF1 Events & Sessions - EventSchedule, Event, formats",
+    "size_bytes": 70396,
+    "sha256": "6514aa0d3389dacd3db8903d51dafce0f626443e14260198b7942f3d27296030",
+    "fetch_date": "2026-06-27T09:26:49.367168+00:00",
+    "ingestion_date": "2026-06-27T09:26:50.687810+00:00"
+  },
+  {
+    "doc_id": "bronze_fastf1_readme",
+    "filename": "fastf1_readme.md",
+    "format": "markdown",
+    "source_url": "https://raw.githubusercontent.com/theOehrly/Fast-F1/main/README.md",
+    "description": "FastF1 GitHub README - présentation et installation",
+    "size_bytes": 2640,
+    "sha256": "61eacbe7b3c3278074cd49785fbadf2ad31940665842b9454b7cf29f4440d43d",
+    "fetch_date": "2026-06-27T09:26:49.546732+00:00",
+    "ingestion_date": "2026-06-27T09:26:50.687810+00:00"
+  },
+  {
+    "doc_id": "bronze_fastf1_code_of_conduct",
+    "filename": "fastf1_code_of_conduct.md",
+    "format": "markdown",
+    "source_url": "https://raw.githubusercontent.com/theOehrly/Fast-F1/main/CODE_OF_CONDUCT.md",
+    "description": "FastF1 Code of Conduct - règles de la communauté",
+    "size_bytes": 11079,
+    "sha256": "4b82849eac485671abc854050daeeab9b07b2f18e0e0089f71b36c59922767be",
+    "fetch_date": "2026-06-27T09:26:49.713624+00:00",
+    "ingestion_date": "2026-06-27T09:26:50.687810+00:00"
+  },
+  {
+    "doc_id": "bronze_fastf1_ergast_api",
+    "filename": "fastf1_ergast_api.txt",
+    "format": "txt",
+    "source_url": "https://docs.fastf1.dev/ergast.html",
+    "description": "FastF1 Ergast API - accès aux données historiques F1",
+    "size_bytes": 66734,
+    "sha256": "6317583b95bc4354c718c523174ebc97b62bb1be83ef6d93bd12e165496f8ff1",
+    "fetch_date": "2026-06-27T09:26:50.376498+00:00",
+    "ingestion_date": "2026-06-27T09:26:50.687810+00:00"
+  },
+  {
+    "doc_id": "bronze_fastf1_examples",
+    "filename": "fastf1_examples.txt",
+    "format": "txt",
+    "source_url": "https://docs.fastf1.dev/examples/index.html",
+    "description": "FastF1 Examples Gallery - exemples d'utilisation et tutoriels",
+    "size_bytes": 2205,
+    "sha256": "87aca46a5cf872b1a94a7269c294aaa42b0d9e35677935dbe3ffeac3dec28bd8",
+    "fetch_date": "2026-06-27T09:26:50.657958+00:00",
+    "ingestion_date": "2026-06-27T09:26:50.687810+00:00"
+  }
+]

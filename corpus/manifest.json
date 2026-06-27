@@ -1,0 +1,58 @@
+[
+  {
+    "filename": "fastf1_core_api.html",
+    "format": "html",
+    "source_url": "https://docs.fastf1.dev/core.html",
+    "description": "FastF1 Core API - Session, Laps, Telemetry, Results",
+    "size_bytes": 255214,
+    "fetch_date": "2026-06-27T09:26:48.889184+00:00"
+  },
+  {
+    "filename": "fastf1_general_functions.html",
+    "format": "html",
+    "source_url": "https://docs.fastf1.dev/fastf1.html",
+    "description": "FastF1 General Functions - get_session, caching, events",
+    "size_bytes": 90232,
+    "fetch_date": "2026-06-27T09:26:49.091491+00:00"
+  },
+  {
+    "filename": "fastf1_events.html",
+    "format": "html",
+    "source_url": "https://docs.fastf1.dev/events.html",
+    "description": "FastF1 Events & Sessions - EventSchedule, Event, formats",
+    "size_bytes": 69521,
+    "fetch_date": "2026-06-27T09:26:49.367168+00:00"
+  },
+  {
+    "filename": "fastf1_readme.md",
+    "format": "markdown",
+    "source_url": "https://raw.githubusercontent.com/theOehrly/Fast-F1/main/README.md",
+    "description": "FastF1 GitHub README - présentation et installation",
+    "size_bytes": 2566,
+    "fetch_date": "2026-06-27T09:26:49.546732+00:00"
+  },
+  {
+    "filename": "fastf1_code_of_conduct.md",
+    "format": "markdown",
+    "source_url": "https://raw.githubusercontent.com/theOehrly/Fast-F1/main/CODE_OF_CONDUCT.md",
+    "description": "FastF1 Code of Conduct - règles de la communauté",
+    "size_bytes": 10897,
+    "fetch_date": "2026-06-27T09:26:49.713624+00:00"
+  },
+  {
+    "filename": "fastf1_ergast_api.txt",
+    "format": "txt",
+    "source_url": "https://docs.fastf1.dev/ergast.html",
+    "description": "FastF1 Ergast API - accès aux données historiques F1",
+    "size_bytes": 59174,
+    "fetch_date": "2026-06-27T09:26:50.376498+00:00"
+  },
+  {
+    "filename": "fastf1_examples.txt",
+    "format": "txt",
+    "source_url": "https://docs.fastf1.dev/examples/index.html",
+    "description": "FastF1 Examples Gallery - exemples d'utilisation et tutoriels",
+    "size_bytes": 1817,
+    "fetch_date": "2026-06-27T09:26:50.657958+00:00"
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "k": 5,
+  "precision_at_k": 1.0,
+  "total_questions": 5,
+  "hits": 5,
+  "details": [
+    {
+      "question": "How to install FastF1 with pip or conda?",
+      "expected_source": "fastf1_readme.md",
+      "expected_keywords": [
+        "pip install",
+        "conda"
+      ],
+      "hit": true,
+      "hit_rank": 1,
+      "top_k_sources": [
+        "fastf1_readme.md",
+        "fastf1_readme.md",
+        "fastf1_readme.md",
+        "fastf1_examples.txt",
+        "fastf1_examples.txt"
+      ]
+    },
+    {
+      "question": "What are the main data objects in FastF1 core for timing and telemetry?",
+      "expected_source": "fastf1_core_api.html",
+      "expected_keywords": [
+        "Session",
+        "Laps",
+        "Telemetry"
+      ],
+      "hit": true,
+      "hit_rank": 1,
+      "top_k_sources": [
+        "fastf1_core_api.html",
+        "fastf1_general_functions.html",
+        "fastf1_general_functions.html",
+        "fastf1_core_api.html",
+        "fastf1_events.html"
+      ]
+    },
+    {
+      "question": "How to get the fastest lap of a driver using pick_fastest in FastF1?",
+      "expected_source": "fastf1_core_api.html",
+      "expected_keywords": [
+        "pick_fastest",
+        "fastest lap"
+      ],
+      "hit": true,
+      "hit_rank": 1,
+      "top_k_sources": [
+        "fastf1_core_api.html",
+        "fastf1_core_api.html",
+        "fastf1_core_api.html",
+        "fastf1_core_api.html",
+        "fastf1_core_api.html"
+      ]
+    },
+    {
+      "question": "What are the different event formats like conventional and sprint in FastF1?",
+      "expected_source": "fastf1_events.html",
+      "expected_keywords": [
+        "conventional",
+        "sprint"
+      ],
+      "hit": true,
+      "hit_rank": 1,
+      "top_k_sources": [
+        "fastf1_events.html",
+        "fastf1_events.html",
+        "fastf1_events.html",
+        "fastf1_events.html",
+        "fastf1_events.html"
+      ]
+    },
+    {
+      "question": "How does the Ergast API interface work for accessing historical F1 race results?",
+      "expected_source": "fastf1_ergast_api.txt",
+      "expected_keywords": [
+        "Ergast",
+        "endpoint"
+      ],
+      "hit": true,
+      "hit_rank": 2,
+      "top_k_sources": [
+        "fastf1_events.html",
+        "fastf1_ergast_api.txt",
+        "fastf1_ergast_api.txt",
+        "fastf1_ergast_api.txt",
+        "fastf1_readme.md"
+      ]
+    }
+  ]
+}

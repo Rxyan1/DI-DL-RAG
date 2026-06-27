@@ -1,0 +1,16 @@
+{
+  "total_chunks": 329,
+  "total_documents": 7,
+  "chunk_size": 512,
+  "chunk_overlap": 64,
+  "avg_chunk_length": 502.741641337386,
+  "chunks_per_document": {
+    "fastf1_core_api.html": 113,
+    "fastf1_general_functions.html": 38,
+    "fastf1_events.html": 24,
+    "fastf1_readme.md": 8,
+    "fastf1_code_of_conduct.md": 30,
+    "fastf1_ergast_api.txt": 111,
+    "fastf1_examples.txt": 5
+  }
+}

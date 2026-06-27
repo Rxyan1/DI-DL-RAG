@@ -1,0 +1,7 @@
+{
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "total_chunks": 329,
+  "db_path": "C:\\Users\\Rayan\\Desktop\\bureau\\cours 2026\\DataLakes\\data\\gold\\fastf1_rag",
+  "table_name": "chunks"
+}
